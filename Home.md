@@ -4,3 +4,9 @@ Welcome to the construction site of the Academy. Here we will be mapping out our
 * **Yumi** - Team Leader / Spriter / Mapper / Writer
 * **Luni** - Coder
 * **Jupiter_five** - Coder
+
+# JOBS:
+* Headmaster
+
+# LOCATIONS:
+* The Academy

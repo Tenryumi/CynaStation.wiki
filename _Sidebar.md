@@ -3,5 +3,6 @@
 
 ### Mechanics subject to change:
 * [Spell Staling](https://github.com/Yewmi/CynaStation/wiki/Stale-Spell-Queue)
+* PDA Replacements
 
 # Suggested mechanics:

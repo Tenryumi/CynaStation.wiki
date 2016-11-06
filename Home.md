@@ -4,4 +4,4 @@ Welcome to the construction site of the Academy. Here we will be mapping out our
 * Spell Memory
 
 ## Mechanics subject to change:
-* Spell Staling
+* [Spell Staling](https://github.com/Yewmi/CynaStation/wiki/Stale-Spell-Queue)

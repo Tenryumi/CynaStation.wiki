@@ -5,6 +5,7 @@ Each department in the Academy works differently. Many people in these departmen
 Closest SS13 equivalence: Medbay
 
 **Task**: Alchemical applications used to fight the many plights, plagues and absurdities the crew will endure.
+
 The possibilities of what Alchemy can create include but are not limited to: Healing salves, antidotes, temporary transformations, curse purging, invisibility, and more. A somewhat versatile department, but requires plenty of preparation and for more exotic potions,  the proper ingredients must be collected. This department is best known for their medical applications, <strike>but sometimes they may be tasked with using their more sinister selection of deadly concoctions</strike>.
 
 ## Thaumaturgy
@@ -12,6 +13,7 @@ The possibilities of what Alchemy can create include but are not limited to: Hea
 Closest SS13 equivalence: Engineering
 
 **Task**: Harnessing of magical technology to manipulate the process of creation, transformation and translocation of matter. 
+
 The people in this department use magic-enhanced technology to construct and repair areas in the station. Given the station's arcane architecture, magical tools and equipment are required to manipulate its structure, electrical systems and atmospherics systems. Of course that's just what their label says; really they spend most of their time tinkering with magic-imbued technology to get as close as they possibly can to being able to manipulate magic, as workers in this department are usually jealous as fuck of the mages' arcane brilliance.
 
 ## Poritus

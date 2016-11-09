@@ -6,6 +6,7 @@
 
 ### Mechanics subject to change:
 [Spell Staling](https://github.com/Yewmi/CynaStation/wiki/Stale-Spell-Queue)
+
 [PDA Replacement ideas](https://github.com/Yewmi/CynaStation/wiki/PDA-Replacements)
 
 # Suggested mechanics:

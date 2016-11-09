@@ -1,3 +1,6 @@
+# The World:
+[Departments](https://github.com/Yewmi/CynaStation/wiki/Departments)
+
 # CORE Mechanics:
 * [Spell Catalysts](https://github.com/Yewmi/CynaStation/wiki/Spell-Catalysts)
 

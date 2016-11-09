@@ -50,10 +50,18 @@ How do you get magic supplies? WITH MAGIC, OF COURSE. This department is respons
 
 ## Stavery
 
-Closes SS13 equivalence: Civilian staff
+Closest SS13 equivalence: Civilian staff
 
-**Head Title**: The Stavery doesn't have a head; it's a collection of miscellaneous jobs.
+**Head Title**: Overseer (manages the activities of 
 
 **Task**: Performing basic tasks to benefit the station, including but not limited to; janitorial services, preparing meals for the crew,  entertainment, etc.
 
 The Stavery's existence is something of a controversial topic amongst the Federation, and the Academy is the first branch of the Federation to allow ordinary crewmembers with non-magic backgrounds to work for the Wizard Federation. Unlike other factions such as the ever-notorious self-righteous faction known as Nanotrasen, the Federation provides equal opportunities to everybody, regardless of race or religion, to work at the Academy. The reasoning behind allowing the everyman to work at the Academy is to provide a better public image of the Federation, and to, however low the chance may be, perhaps find individuals whom have the gift of the arcane! Naturally the risks of allowing just anybody to work for the Federation are indeed great, as many have already tried to attack or steal the secrets of the Federation. But it is a risk well worth taking, as the Academy has already served to improve the public opinion on the Federation. Because of this, the Stavery is here to stay.
+
+## The Headmaster/Headmistress
+
+Closest SS13 equivalence: Captain
+
+**Task**: Coordinating and managing the daily activities of the crew.
+
+The Headmaster (or headmistress) is the posterchild of the Acedemy, and acts as the representative of the Academy's ultimate goal. He/She is the most closely tied with the Wizard Federation and has the most adept mastery of the schools of education on the station. Every 'HM' will act differently from one another, and some may not agree with each other on how the Academy should be run, but they all share the common goal of seeing to it that everybody has a pleasant and productive stay at the Academy.

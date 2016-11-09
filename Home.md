@@ -5,8 +5,5 @@ Welcome to the construction site of the Academy. Here we will be mapping out our
 * **Luni** - Coder
 * **Jupiter_five** - Coder
 
-# JOBS:
-* Headmaster
-
 # LOCATIONS:
 * The Academy

@@ -52,7 +52,7 @@ How do you get magic supplies? WITH MAGIC, OF COURSE. This department is respons
 
 Closest SS13 equivalence: Civilian staff
 
-**Head Title**: Overseer (manages the activities of 
+**Head Title**: Overseer
 
 **Task**: Performing basic tasks to benefit the station, including but not limited to; janitorial services, preparing meals for the crew,  entertainment, etc.
 

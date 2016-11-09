@@ -30,3 +30,18 @@ Closest SS13 equivalence: _None_
 **Task**: Learning/teaching the methods and appliances of arcane manipulation.
 
 The primary reason the Academy was constructed. Students in this field will learn from their teachers how to make that wand more than just a magical stick. There are multiple schools of magic, and there must be a specialized teacher for each. These schools include; Wards, charms, jinxes and runes. What do these types of magic do? Well, you'll have to apply at the Academy to find out! Of course, magic isn't for everybody and there are many whom simply cannot cast no matter how hard they try, which is why they choose to specialize in other departments so that they may still be a major part of our work here at the Academy... while still doing cool magic-ish shit, of course.
+
+## Trannelus
+Closest SS13 equivalence: Cargo
+
+**Task**: Manipulating the magic of teleportation to transport goods and people.
+
+How do you get magic supplies? WITH MAGIC, OF COURSE. This department is responsible for ALL transportation to and from the station. This includes transportation of supplies, crewmembers, and even prisoners. Due to the elaborate procedures required to harness translocation magic to its fullest potential, dedicated and specialized workers are required to work here. The department's structure can best be compared to that of an airport. Yes, this includes pilots. Contrary to popular belief, mass translocation cannot occur instantly. When matter is translocated, it is shifted to another plane where it begins moving through an endless void. Because of this specialized pods with complete rooms are built to be translocated. Think of these pods as alter-dimensional shuttles. Once the course has been set and the pod has started moving, the transporting individuals can rest easy during transport; since they're in another dimension, they carry no risk of the pod colliding with anything, or encountering trouble, as a space shuttle normally would when travelling across the cosmos. Of course they can't remain in this dimension forever, or else their ties with our dimension begin to fade and <strike>[REDACTED]</strike>. But of course we have trained professionals guiding these people, so you have nothing to worry about!
+
+## Stavery
+
+Closes SS13 equivalence: Civilian staff
+
+**Task**: Performing basic tasks to benefit the station, including but not limited to; janitorial services, preparing meals for the crew,  entertainment, etc.
+
+The Stavery's existence is something of a controversial topic amongst the Federation, and the Academy is the first branch of the Federation to allow ordinary crewmembers with non-magic backgrounds to work for the Wizard Federation. Unlike other factions such as the ever-notorious self-righteous faction known as Nanotrasen, the Federation provides equal opportunities to everybody, regardless of race or religion, to work at the Academy. The reasoning behind allowing the everyman to work at the Academy is to provide a better public image of the Federation, and to, however low the chance may be, perhaps find individuals whom have the gift of the arcane! Naturally the risks of allowing just anybody to work for the Federation are indeed great, as many have already tried to attack or steal the secrets of the Federation. But it is a risk well worth taking, as the Academy has already served to improve the public opinion on the Federation. Because of this, the Stavery is here to stay.

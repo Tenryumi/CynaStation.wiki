@@ -31,7 +31,7 @@ Closest SS13 equivalence: Security
 _I'd love ideas on how to make a magic-themed security team. Please let me know of any ideas you have for these guys, as I currently have none._
 
 ## Magery
-Closest SS13 equivalence: _None_
+Closest SS13 equivalence: Science
 
 **Head Title**: Archmage
 

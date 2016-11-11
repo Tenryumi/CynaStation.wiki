@@ -3,7 +3,6 @@ Welcome to the construction site of the Academy. Here we will be mapping out our
 # PEOPLE WORKING ON THIS PROJECT:
 * **Yumi** - Team Leader / Spriter / Mapper / Writer
 * **Luni** - Coder
-* **Jupiter_five** - Coder
 
 # LOCATIONS:
 * The Academy

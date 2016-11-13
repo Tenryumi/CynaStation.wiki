@@ -1,5 +1,5 @@
 # The World:
-* [Departments](https://github.com/Yewmi/CynaStation/wiki/Departments)
+* [Departments and Jobs](https://github.com/Yewmi/CynaStation/wiki/Departments)
 
 # CORE Mechanics:
 * [Spell Catalysts](https://github.com/Yewmi/CynaStation/wiki/Spell-Catalysts)
